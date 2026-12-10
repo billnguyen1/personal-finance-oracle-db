@@ -5,7 +5,7 @@ A team database project for IS 320 (Advanced Business Applications) at UMBC, Fal
 
 ## What's in this repo
 - `[your-sql-file-name].sql`: CREATE TABLE, INSERT, 4 SELECT queries, and 2 UPDATE statements
-- `erd.png`: final EERD
+- `Project Proposal - IS 320 (2).png`: final EERD
 
 ## Highlights
 - **Design:** 6 tables in 3NF (App_User, Account, Transactions, Category, Budget, Financial_Goal), with Income and Expense subtypes
