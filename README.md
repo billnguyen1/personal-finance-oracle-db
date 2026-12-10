@@ -4,7 +4,7 @@
 A team database project for IS 320 (Advanced Business Applications) at UMBC, Fall 2026. The system keeps a person's accounts, transactions, budgets, and savings goals in one consistent database instead of scattered apps and spreadsheets.
 
 ## What's in this repo
-- `[your-sql-file-name].sql`: CREATE TABLE, INSERT, 4 SELECT queries, and 2 UPDATE statements
+- `Group11_Final_Project-1.sql`: CREATE TABLE, INSERT, 4 SELECT queries, and 2 UPDATE statements
 - `Project Proposal - IS 320 (2).png`: final EERD
 
 ## Highlights
